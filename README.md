@@ -89,3 +89,8 @@ This project demonstrates practical experience in:
 - Exploratory data analysis
 - Data aggregation and grouping
 - Data visualization with Matplotlib and Seaborn
+
+---
+
+## Author
+Abiodun Oladayo
